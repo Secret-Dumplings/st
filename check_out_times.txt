@@ -1,0 +1,9 @@
+advice#5
+hello#4
+hi#4
+anyone#2
+nobody#2
+who#2
+whoever#2
+whom#2
+whose#2
